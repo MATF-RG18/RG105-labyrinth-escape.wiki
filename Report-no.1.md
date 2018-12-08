@@ -1,0 +1,3 @@
+Postavljen je koordinatni sistem kao osnova za kasniji rad. Do sledeceg reporta plan je da napravim telo igraca i zapocnem sa pravljenjem okolnog prostora, prvo poda a nakon toga i spoljnih zidova.
+
+![](https://github.com/MATF-RG18/RG105-labyrinth-escape/blob/master/screenshots/Screenshot_2018-11-08_17-00-20.png)
